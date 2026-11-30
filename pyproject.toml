@@ -1,0 +1,18 @@
+[project]
+name = "local-code-ai-lab"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Alban Linchet", email = "alban.linchet.martinez@ulb.be" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.29.0",
+]
+
+[project.scripts]
+local-code-ai-lab = "local_code_ai_lab:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
